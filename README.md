@@ -86,3 +86,6 @@ lib/
 │   ├── onboarding/       # Splash & Onboarding flow
 │   └── profile/          # Settings, Avatar, Theme, Focus Goal & Reminders
 └── shared/widgets/       # AppShell, CountdownPill, NextClassCard, PriorityBadge
+## Developers
+- **Muhammad Tahir** (`@Tahir123-cell`)
+- **Raja Muhammad Ismail** (`@rajaismail3792-tech`)
